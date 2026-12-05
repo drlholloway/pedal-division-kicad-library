@@ -182,7 +182,7 @@
 		(uuid "eda57bdb-9344-4e4e-8583-2e2dfef4203d")
 	)
 	(embedded_fonts no)
-	(model "${PD_3D_MODELS}/694106301002.stp"
+	(model "${PD_3D_MODELS}/694106301002-colored.stp"
 		(offset
 			(xyz 3.619999831 3.779999915 5.669999991)
 		)

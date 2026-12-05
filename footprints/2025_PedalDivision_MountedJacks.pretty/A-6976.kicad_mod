@@ -311,7 +311,7 @@
 		(uuid "95f9d00c-9f51-486e-b146-2349f8bc71a6")
 	)
 	(embedded_fonts no)
-	(model "${PD_3D_MODELS}/ck-6.35-308.step"
+	(model "${PD_3D_MODELS}/ck-6.35-308-colored.step"
 		(offset
 			(xyz 0 0 0)
 		)
