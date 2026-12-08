@@ -16,15 +16,15 @@
 		)
 	)
 	(property "Value" "6mm"
-		(at -1.42 2.58 0)
+		(at 3.4 -4.36 0)
 		(layer "F.SilkS")
 		(uuid "f8572b44-d51b-4fc1-8ebe-4c66cf46d2a4")
 		(effects
 			(font
-				(size 0.75 0.75)
+				(size 0.6 0.6)
 				(thickness 0.125)
 			)
-			(justify left bottom)
+			(justify right)
 		)
 	)
 	(property "Datasheet" ""
@@ -54,18 +54,58 @@
 		)
 	)
 	(property "Label" "LABEL"
-		(at 0 -3.78 0)
+		(at -3.4 -4.36 0)
 		(layer "F.SilkS")
 		(uuid "ff0b0af5-b6bd-42aa-a17a-d1e93a3507c9")
 		(effects
 			(font
-				(size 0.75 0.75)
+				(size 0.6 0.6)
 				(thickness 0.125)
 			)
-			(justify bottom)
+			(justify left)
 		)
 	)
 	(attr through_hole)
+	(fp_line
+		(start -2.667 -3.75)
+		(end 2.667 -3.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e5074c20-138a-4fa5-ba6e-aa3f3d5074c6")
+	)
+	(fp_line
+		(start -2.667 -3.75)
+		(end -2.667 -3.293)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b4b167a3-15e9-4e73-81b7-79144d033ace")
+	)
+	(fp_line
+		(start 0 -3.75)
+		(end 0 -3.293)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ef4a298e-4ec1-4d2d-af7f-462796cc0f09")
+	)
+	(fp_line
+		(start 2.667 -3.75)
+		(end 2.667 -3.293)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c1a82789-b3cd-4b0e-9ffc-16244649d528")
+	)
 	(fp_line
 		(start -3.048 2.794)
 		(end -3.048 -0.254)

@@ -17,16 +17,15 @@
 		)
 	)
 	(property "Value" "VAL**"
-		(at 0 5.461 0)
-		(unlocked yes)
+		(at 3.556 -4.77 0)
 		(layer "F.SilkS")
-		(hide yes)
 		(uuid "903270db-3984-472f-9ca1-08dee7a89d87")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.6 0.6)
+				(thickness 0.125)
 			)
+			(justify right)
 		)
 	)
 	(property "Datasheet" ""
@@ -42,15 +41,29 @@
 			)
 		)
 	)
-	(property "Description" "LABEL"
-		(at -5.334 -2.286 0)
-		(layer "F.SilkS")
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
 		(uuid "853355c8-bc9c-4626-96bd-41912028c0f3")
 		(effects
 			(font
-				(size 1 1)
-				(thickness 0.15)
+				(size 0.6 0.6)
+				(thickness 0.125)
 			)
+			(justify left)
+		)
+	)
+	(property "Label" "LABEL"
+		(at -3.556 -4.77 0)
+		(layer "F.SilkS")
+		(uuid "24949dd8-8129-45e2-9b08-615f3159e3e3")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.125)
+			)
+			(justify left)
 		)
 	)
 	(property "Bias" "4.5V"
@@ -67,6 +80,46 @@
 		)
 	)
 	(attr through_hole)
+	(fp_line
+		(start -3.048 -4.16)
+		(end 3.048 -4.16)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "11ae001a-e558-4e9d-ad0b-cc317fec818d")
+	)
+	(fp_line
+		(start -3.048 -4.16)
+		(end -3.048 -3.703)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "6152aaf7-75d1-4c81-9197-f820976de442")
+	)
+	(fp_line
+		(start 0 -4.16)
+		(end 0 -3.703)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "8a649e30-2565-4f63-8d66-0c238adc3f49")
+	)
+	(fp_line
+		(start 3.048 -4.16)
+		(end 3.048 -3.703)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9b77ceaa-7fb5-40b4-bb6d-779b1c43b6e5")
+	)
 	(fp_line
 		(start -4.064 0)
 		(end -3.556 0)
@@ -249,17 +302,6 @@
 		(fill no)
 		(layer "F.CrtYd")
 		(uuid "b7352d8b-40b4-49ae-92a1-2f074eda1d93")
-	)
-	(fp_text user "${VALUE}"
-		(at 0.508 0 0)
-		(layer "F.SilkS")
-		(uuid "a204d22b-5fa9-4b17-a5c9-2731a829a61e")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
 	)
 	(pad "1" thru_hole circle
 		(at 0 2.54 90)
